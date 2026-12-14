@@ -1,0 +1,37 @@
+{
+  "download_url": "https://github.com/NK-Studio/prism/releases/tag/v1.6.4",
+  "notes": {
+    "en": [
+      "One slider drag in the Properties panel is one history step, so one Undo takes it back.",
+      "The Properties panel's Opacity and Fill sliders end at the value where you let go.",
+      "Floating document windows no longer jump between a 1x and a 2x display (macOS).",
+      "The white arrow cursor clicks exactly at its tip at 1x.",
+      "The Crop, Magic Wand and marquee cursors no longer have their outline cut off.",
+      "Panel tabs and the Home button are named, so screen readers and automation can find them."
+    ],
+    "ko": [
+      "속성 패널에서 슬라이더를 한 번 드래그하면 히스토리에 한 단계만 남아, 실행 취소 한 번으로 되돌려져요.",
+      "속성 패널의 불투명도와 칠 슬라이더가 놓은 위치의 값으로 끝나요.",
+      "떠 있는 문서 창이 1x와 2x 디스플레이 사이에서 튀지 않아요(macOS).",
+      "흰 화살표 커서가 1x에서 정확히 끝으로 클릭해요.",
+      "자르기, 마술봉, 사각형 선택 커서의 테두리가 잘리지 않아요.",
+      "패널 탭과 홈 버튼에 이름이 붙어 스크린 리더와 자동화 도구가 찾을 수 있어요."
+    ]
+  },
+  "notes_url": "https://github.com/NK-Studio/prism/releases/tag/v1.6.4",
+  "platforms": {
+    "macos-aarch64": {
+      "sha256": "e53c50fe13baa03850246098c013f916428eabae387ad7e315414f247319cfca",
+      "size": 44204765,
+      "url": "https://github.com/NK-Studio/prism/releases/download/v1.6.4/prism-1.6.4-macos-aarch64.app.zip"
+    },
+    "windows-x64": {
+      "sha256": "089f985fefeaf8ec83c1ea1173f54eb916933fbc72e188b84c916a28b1f41257",
+      "size": 65347584,
+      "url": "https://github.com/NK-Studio/prism/releases/download/v1.6.4/prism-1.6.4-windows-x64.msi"
+    }
+  },
+  "pub_date": "2026-12-14",
+  "schema": 1,
+  "version": "1.6.4"
+}
