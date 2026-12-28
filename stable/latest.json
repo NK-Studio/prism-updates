@@ -1,0 +1,29 @@
+{
+  "download_url": "https://github.com/NK-Studio/prism/releases/tag/v1.6.6",
+  "notes": {
+    "en": [
+      "Esc while typing W, H, X or Y in Properties leaves the layer or artboard as it was.",
+      "Typing a number beside a slider is one history step, and Esc puts the old value back."
+    ],
+    "ko": [
+      "속성의 W/H/X/Y에 입력하다 Esc를 누르면 레이어나 대지가 바뀌지 않아요.",
+      "슬라이더 옆 숫자 칸에 값을 입력하면 작업 내역이 한 단계만 남고, Esc를 누르면 원래 값으로 돌아가요."
+    ]
+  },
+  "notes_url": "https://github.com/NK-Studio/prism/releases/tag/v1.6.6",
+  "platforms": {
+    "macos-aarch64": {
+      "sha256": "3b94cb2b1dc47b70d7b9f36fd82414a35d6800ea86a1563d93007c34ebdd37ea",
+      "size": 44202137,
+      "url": "https://github.com/NK-Studio/prism/releases/download/v1.6.6/prism-1.6.6-macos-aarch64.app.zip"
+    },
+    "windows-x64": {
+      "sha256": "66e77ba963ff67e5f0e50ae2c75f94db48843eb32e4c9ee69121c9e7762516a6",
+      "size": 65466368,
+      "url": "https://github.com/NK-Studio/prism/releases/download/v1.6.6/prism-1.6.6-windows-x64.msi"
+    }
+  },
+  "pub_date": "2026-12-28",
+  "schema": 1,
+  "version": "1.6.6"
+}
